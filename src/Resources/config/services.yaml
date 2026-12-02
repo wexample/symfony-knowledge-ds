@@ -1,0 +1,17 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+        public: false
+
+    Wexample\SymfonyKnowledgeDs\Service\:
+        resource: '../../Service'
+
+    Wexample\SymfonyKnowledgeDs\Controller\:
+        resource: '../../Controller/'
+        tags: ['controller.service_arguments']
+
+    # A page is opened as the design system's menus decide (RouteAccessService),
+    # in place of symfony-knowledge's default — every page.
+    Wexample\SymfonyKnowledge\Interface\KnowledgeRouteAccessInterface:
+        alias: Wexample\SymfonyKnowledgeDs\Service\DesignSystemKnowledgeRouteAccess

@@ -1,0 +1,74 @@
+@use '@wexample/symfony-design-system/components/disclosure/disclosure';
+// The search field: the form's shapes, its addon (search-input has no sheet of its own).
+@use '@wexample/symfony-design-system/css/shapes/form';
+@use '@wexample/symfony-design-system/css/shapes/form/addon';
+@use '@wexample/symfony-design-system/css/shapes/form/filter';
+@use '@wexample/symfony-design-system/css/shapes/zone';
+@use '@wexample/symfony-design-system/components/tab/tab';
+@use '@wexample/symfony-design-system/css/shapes/empty';
+@use '@wexample/symfony-design-system/css/shapes/stack';
+
+// An entry: its title and the page it leads to on a line, its summary or
+// its whole text under them.
+.knowledge-browser--entry {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.knowledge-browser--head {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-1);
+}
+
+.knowledge-browser--title {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 600;
+}
+
+// The title opening an entry in place: read as a title, pressed as a button.
+.knowledge-browser--toggle {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-align: start;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.knowledge-browser--open {
+  display: inline-flex;
+  color: var(--color-text-secondary, inherit);
+}
+
+.knowledge-browser--summary {
+  margin: 0;
+}
+
+// Its text, markdown drawn: paragraphs and lists close together, code kept
+// in its lines.
+.knowledge-browser--body {
+  > :first-child {
+    margin-top: 0;
+  }
+
+  > :last-child {
+    margin-bottom: 0;
+  }
+
+  p,
+  ul,
+  ol {
+    margin: 0 0 var(--space-1);
+  }
+
+  pre {
+    overflow-x: auto;
+  }
+}

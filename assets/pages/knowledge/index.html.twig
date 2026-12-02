@@ -1,0 +1,14 @@
+{%- extends '@front/layouts/private/layout.html.twig' -%}
+
+{#- The knowledge base, in the dock beside any page: what explains the page
+    the reader is on, then all of it by group, searched as it is typed. Its
+    tabs and search keep still while the rest scrolls: it fills the room. -#}
+{%- block page_body -%}
+    <div class="page--fill">
+        {{ vue(render_pass, '@WexampleSymfonyKnowledgeDsBundle/vue/knowledge-browser', {
+            here: knowledge_here,
+            groups: knowledge_groups,
+            groupLabels: knowledge_group_labels,
+        }) }}
+    </div>
+{%- endblock -%}

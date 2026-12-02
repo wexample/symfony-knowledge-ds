@@ -1,0 +1,183 @@
+en:
+  search: "Search the knowledge"
+  nothing: "Nothing found."
+  here: "On this page"
+  here_none: "Nothing explains this page yet."
+  all: "All"
+  open_page: "Open the page"
+
+fr:
+  search: "Chercher dans les connaissances"
+  nothing: "Rien trouvé."
+  here: "Sur cette page"
+  here_none: "Rien n’explique encore cette page."
+  all: "Tout"
+  open_page: "Ouvrir la page"
+
+ar:
+  search: "ابحث في المعرفة"
+  nothing: "لم يُعثر على شيء."
+  here: "في هذه الصفحة"
+  here_none: "لا شيء يشرح هذه الصفحة بعد."
+  all: "الكل"
+  open_page: "افتح الصفحة"
+
+bn:
+  search: "জ্ঞানভান্ডারে খুঁজুন"
+  nothing: "কিছু পাওয়া যায়নি।"
+  here: "এই পৃষ্ঠায়"
+  here_none: "এই পৃষ্ঠার কোনো ব্যাখ্যা এখনও নেই।"
+  all: "সব"
+  open_page: "পৃষ্ঠাটি খুলুন"
+
+de:
+  search: "Wissen durchsuchen"
+  nothing: "Nichts gefunden."
+  here: "Auf dieser Seite"
+  here_none: "Zu dieser Seite gibt es noch keine Erklärung."
+  all: "Alles"
+  open_page: "Seite öffnen"
+
+es:
+  search: "Buscar en el conocimiento"
+  nothing: "No se encontró nada."
+  here: "En esta página"
+  here_none: "Todavía nada explica esta página."
+  all: "Todo"
+  open_page: "Abrir la página"
+
+fa:
+  search: "جستجو در دانش"
+  nothing: "چیزی پیدا نشد."
+  here: "در این صفحه"
+  here_none: "هنوز چیزی این صفحه را توضیح نمی‌دهد."
+  all: "همه"
+  open_page: "باز کردن صفحه"
+
+fi:
+  search: "Hae tietämyksestä"
+  nothing: "Mitään ei löytynyt."
+  here: "Tällä sivulla"
+  here_none: "Tätä sivua ei vielä selitetä."
+  all: "Kaikki"
+  open_page: "Avaa sivu"
+
+he:
+  search: "חיפוש בידע"
+  nothing: "לא נמצא דבר."
+  here: "בעמוד זה"
+  here_none: "עדיין אין הסבר לעמוד זה."
+  all: "הכול"
+  open_page: "פתיחת העמוד"
+
+hi:
+  search: "ज्ञानकोश में खोजें"
+  nothing: "कुछ नहीं मिला।"
+  here: "इस पृष्ठ पर"
+  here_none: "इस पृष्ठ का अभी कोई विवरण नहीं है।"
+  all: "सभी"
+  open_page: "पृष्ठ खोलें"
+
+id:
+  search: "Cari di pengetahuan"
+  nothing: "Tidak ada yang ditemukan."
+  here: "Di halaman ini"
+  here_none: "Belum ada penjelasan untuk halaman ini."
+  all: "Semua"
+  open_page: "Buka halaman"
+
+it:
+  search: "Cerca nelle conoscenze"
+  nothing: "Nessun risultato."
+  here: "In questa pagina"
+  here_none: "Nulla spiega ancora questa pagina."
+  all: "Tutto"
+  open_page: "Apri la pagina"
+
+ja:
+  search: "ナレッジを検索"
+  nothing: "見つかりませんでした。"
+  here: "このページ"
+  here_none: "このページの説明はまだありません。"
+  all: "すべて"
+  open_page: "ページを開く"
+
+ko:
+  search: "지식 검색"
+  nothing: "찾은 항목이 없습니다."
+  here: "이 페이지"
+  here_none: "이 페이지에 대한 설명이 아직 없습니다."
+  all: "전체"
+  open_page: "페이지 열기"
+
+nl:
+  search: "Kennis doorzoeken"
+  nothing: "Niets gevonden."
+  here: "Op deze pagina"
+  here_none: "Er is nog geen uitleg voor deze pagina."
+  all: "Alles"
+  open_page: "Pagina openen"
+
+pl:
+  search: "Szukaj w wiedzy"
+  nothing: "Nic nie znaleziono."
+  here: "Na tej stronie"
+  here_none: "Nic jeszcze nie objaśnia tej strony."
+  all: "Wszystko"
+  open_page: "Otwórz stronę"
+
+pt_BR:
+  search: "Pesquisar no conhecimento"
+  nothing: "Nada encontrado."
+  here: "Nesta página"
+  here_none: "Nada explica esta página ainda."
+  all: "Tudo"
+  open_page: "Abrir a página"
+
+ru:
+  search: "Искать в базе знаний"
+  nothing: "Ничего не найдено."
+  here: "На этой странице"
+  here_none: "Для этой страницы пока нет пояснений."
+  all: "Всё"
+  open_page: "Открыть страницу"
+
+th:
+  search: "ค้นหาในคลังความรู้"
+  nothing: "ไม่พบสิ่งใด"
+  here: "ในหน้านี้"
+  here_none: "ยังไม่มีคำอธิบายสำหรับหน้านี้"
+  all: "ทั้งหมด"
+  open_page: "เปิดหน้า"
+
+tr:
+  search: "Bilgide ara"
+  nothing: "Hiçbir şey bulunamadı."
+  here: "Bu sayfada"
+  here_none: "Bu sayfayı açıklayan bir şey henüz yok."
+  all: "Tümü"
+  open_page: "Sayfayı aç"
+
+ur:
+  search: "معلومات میں تلاش کریں"
+  nothing: "کچھ نہیں ملا۔"
+  here: "اس صفحے پر"
+  here_none: "اس صفحے کی ابھی کوئی وضاحت نہیں۔"
+  all: "سب"
+  open_page: "صفحہ کھولیں"
+
+vi:
+  search: "Tìm trong kiến thức"
+  nothing: "Không tìm thấy gì."
+  here: "Trên trang này"
+  here_none: "Chưa có gì giải thích trang này."
+  all: "Tất cả"
+  open_page: "Mở trang"
+
+zh:
+  search: "搜索知识库"
+  nothing: "未找到任何内容。"
+  here: "本页"
+  here_none: "暂时没有关于本页的说明。"
+  all: "全部"
+  open_page: "打开页面"

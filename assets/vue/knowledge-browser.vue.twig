@@ -1,0 +1,71 @@
+{%- extends '@WexampleSymfonyDesignSystemBundle/components/_abstract/vue/vue.vue.twig' -%}
+
+{%- block vue_config -%}
+    {{ trans_js(render_pass, 'WexampleSymfonyKnowledgeDsBundle.vue.knowledge-browser::*') }}
+{%- endblock -%}
+
+{%- block vue_require -%}
+    {{- vue_require(render_pass, '@WexampleSymfonyDesignSystemBundle/components/disclosure') -}}
+    {{- vue_require(render_pass, '@WexampleSymfonyDesignSystemBundle/components/search-input') -}}
+    {{- vue_require(render_pass, '@WexampleSymfonyDesignSystemBundle/components/tab') -}}
+{%- endblock -%}
+
+{#- An entry: its title — opening it in place —, the page it leads to, its
+    summary, and its whole text once opened (`whole`: shown so at once). -#}
+{%- macro entry(whole = false) -%}
+    <article class="knowledge-browser--entry">
+        <div class="knowledge-browser--head">
+            {%- if whole -%}
+                <h3 class="knowledge-browser--title">[[ entry.title ]]</h3>
+            {%- else -%}
+                <button type="button" class="knowledge-browser--title knowledge-browser--toggle" :aria-expanded="isOpened(entry) ? 'true' : 'false'" @click="toggle(entry)">[[ entry.title ]]</button>
+            {%- endif -%}
+            <a v-if="entry.url" class="knowledge-browser--open" :href="entry.url" :title="t('open_page')" :aria-label="t('open_page')">{{ icon('ph:bold/arrow-square-out') }}</a>
+        </div>
+        {%- if whole -%}
+            <div class="knowledge-browser--body" v-html="bodyHtml(entry)"></div>
+        {%- else -%}
+            <div v-if="isOpened(entry)" class="knowledge-browser--body" v-html="bodyHtml(entry)"></div>
+            <p v-else-if="entry.summary" class="knowledge-browser--summary text-secondary">[[ entry.summary ]]</p>
+        {%- endif -%}
+    </article>
+{%- endmacro -%}
+
+{%- block vue_body -%}
+    {%- import _self as knowledge -%}
+    {#- The tabs and the search keep still at the top, what they show scrolls
+        under them. -#}
+    <div class="knowledge-browser zone zone--split zone--split--vertical zone--split--joined">
+        <div class="zone zone--narrow">
+            <tab :items="tabs" :active-key="shown" fill @change="(key) => shown = key"></tab>
+            <div class="zone--content">
+                <search-input v-model="query" :placeholder="t('search')"></search-input>
+            </div>
+        </div>
+
+        <div class="zone zone--scrollable">
+            <div class="zone--content stack--vertical">
+                {#- What explains the page open, whole. -#}
+                <template v-if="shown === 'here'">
+                    <p v-if="!here.length" class="empty">[[ t('here_none') ]]</p>
+                    <template v-for="entry in here" :key="entry.key">{{ knowledge.entry(true) }}</template>
+                </template>
+
+                {#- Searched: what was found, every group together. -#}
+                <template v-else-if="found">
+                    <p v-if="!found.length" class="empty">[[ t('nothing') ]]</p>
+                    <template v-for="entry in found" :key="entry.key">{{ knowledge.entry() }}</template>
+                </template>
+
+                {#- All of it, a group folded each. -#}
+                <template v-else>
+                    <disclosure v-for="(entries, group) in groups" :key="group" :label="labelOf(group)" :count="entries.length">
+                        <div class="stack--vertical">
+                            <template v-for="entry in entries" :key="entry.key">{{ knowledge.entry() }}</template>
+                        </div>
+                    </disclosure>
+                </template>
+            </div>
+        </div>
+    </div>
+{%- endblock -%}
