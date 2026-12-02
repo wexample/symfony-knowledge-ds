@@ -71,4 +71,15 @@
   pre {
     overflow-x: auto;
   }
+
+  // Its own headings, under the entry's title: the text's size, set apart
+  // by their weight and the room above them.
+  h1,
+  h2,
+  h3,
+  h4 {
+    margin: var(--space-2) 0 var(--space-1);
+    font-size: 1em;
+    font-weight: 600;
+  }
 }
