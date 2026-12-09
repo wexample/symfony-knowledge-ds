@@ -1,6 +1,6 @@
 # symfony-knowledge-ds
 
-Version: 2.0.6
+Version: 2.0.7
 
 Design-system screens for symfony-knowledge: the knowledge base read in the dock, what explains the page open first
 
