@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-knowledge-ds",
   "description": "Design-system screens for symfony-knowledge: the knowledge base read in the dock, what explains the page open first",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "type": "library",
   "license": "MIT",
   "autoload": {
