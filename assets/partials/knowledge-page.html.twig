@@ -1,0 +1,5 @@
+{#- One page read whole, its markdown drawn by the design system. Its title is
+    the page's to write. Takes `knowledge_page`. -#}
+<div class="content">
+    {{ (knowledge_page.body ?? '') | markdown_ds }}
+</div>

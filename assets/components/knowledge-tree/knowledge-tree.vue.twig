@@ -1,0 +1,27 @@
+{%- extends '@WexampleSymfonyDesignSystemBundle/components/_abstract/vue/vue.vue.twig' -%}
+
+{%- block vue_config -%}
+    {{ parent() }}
+    {{- trans_js(render_pass, 'WexampleSymfonyKnowledgeDsBundle.components.knowledge-tree.knowledge-tree::*') -}}
+{%- endblock -%}
+
+{%- block vue_require -%}
+    {{ parent() }}
+    {{- vue_require(render_pass, '@WexampleSymfonyDesignSystemBundle/components/search-input') -}}
+    {{- vue_require(render_pass, '@WexampleSymfonyDesignSystemBundle/components/tree') -}}
+{%- endblock -%}
+
+{#- The search keeps still at the top, the tree scrolls under it. -#}
+{%- block vue_body -%}
+    <div class="zone zone--split zone--split--vertical">
+        <div v-if="search && pages.length" class="zone zone--narrow">
+            <div class="zone--content">
+                <search-input v-model="query" :placeholder="word('search')"></search-input>
+            </div>
+        </div>
+        <div class="zone zone--scrollable">
+            <tree v-if="items.length" :key="treeKey" :items="items"></tree>
+            <p v-else class="empty">[[ word(pages.length ? 'nothing' : 'empty') ]]</p>
+        </div>
+    </div>
+{%- endblock -%}

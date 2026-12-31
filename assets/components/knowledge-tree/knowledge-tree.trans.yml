@@ -1,0 +1,9 @@
+en:
+  search: 'Search the pages'
+  nothing: 'Nothing found.'
+  empty: 'No page yet.'
+
+fr:
+  search: 'Chercher dans les pages'
+  nothing: 'Rien trouvé.'
+  empty: 'Aucune page pour l’instant.'

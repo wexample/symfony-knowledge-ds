@@ -1,0 +1,5 @@
+// What `knowledge-page.html.twig` draws with, for the stylesheet of a page including it.
+@use '@wexample/symfony-design-system/css/shapes/content';
+// What the text may hold: a table, an alert, code.
+@use '@wexample/symfony-design-system/components/data-table/data-table';
+@use '@wexample/symfony-design-system/components/message/message';
