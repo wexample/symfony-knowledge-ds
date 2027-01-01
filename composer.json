@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-knowledge-ds",
   "description": "Design-system screens for symfony-knowledge: the knowledge base read in the dock, what explains the page open first",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -17,8 +17,8 @@
   ],
   "require": {
     "php": ">=8.5",
-    "wexample/symfony-knowledge": ">=3.0.0",
-    "wexample/symfony-design-system": ">=66.0.0",
+    "wexample/symfony-knowledge": ">=4.0.0",
+    "wexample/symfony-design-system": ">=67.0.0",
     "wexample/symfony-helpers": ">=21.0.0",
     "wexample/symfony-loader": ">=41.0.0"
   },
